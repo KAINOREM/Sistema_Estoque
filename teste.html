@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="aparecer()"></button>
+    <div style="display: none;display: flex; gap: 10px;" id="aparecer">
+    <button onclick="subtrai()">-</button>
+    <h1 id="valor">0</h1>
+    <button onclick="somar()">+</button>
+    </div>
+    
+    <script>
+        function subtrai() {
+            let quantidade = parseInt(document.getElementById("valor").innerText);
+            document.getElementById("valor").innerHTML = quantidade - 1;
+        }
+        function somar() {
+            let quantidade = parseInt(document.getElementById("valor").innerText);
+            document.getElementById("valor").innerHTML = quantidade + 1;
+        }
+        function aparecer() {
+            let elemento = document.getElementById("aparecer");
+            let visivel = window.getComputedStyle(elemento).display !== "none";
+            if(visivel) {
+                document.getElementById("aparecer").style.display = "none";
+            } else {
+                document.getElementById("aparecer").style.display = "block";
+            }
+        }
+
+
+    </script>
+</body>
+</html>
