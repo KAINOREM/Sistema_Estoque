@@ -1,13 +1,13 @@
 <html>
     <head>
-        <title>Sistema Bancário - Editar Produto</title>
+        <title>Sistema Estoque - Movimentação</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
     
     <body>
         <div>
-            <h1>Editar Produto</h1>
+            <h1>Movimentação</h1>
             
             <div>
                 <h2>Dados</h2>
@@ -37,7 +37,7 @@
                     $conexao->close();
                 ?>      
                 <div>
-                    <a href="site_cadastrar_produto.php">← Voltar ao Painel</a>
+                    <a href="site_gestao_estoque.php">← Voltar ao Painel</a>
                 </div>
             </div>
         </div>
