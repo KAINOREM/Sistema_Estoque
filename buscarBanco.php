@@ -35,7 +35,7 @@
 
             echo '<form method="POST" action="editar_Produto.php">';
             echo '<input type="hidden" name="IdProduto_Editar" value="' . $estoque['IdProduto'] . '">';
-            echo '<button type="submit">Editar</button></form>';
+            echo '<button type="submit">Movimentação</button></form>';
 
             echo '<form method="POST" action="apagarBanco.php">';
             echo '<input type="hidden" name="idProduto_Apagar" value="' . $estoque['IdProduto'] . '">';

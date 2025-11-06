@@ -54,11 +54,39 @@
 
             echo '<form method="POST" action="transacao.php">';
             echo '<input type="hidden" name="IdProduto" value="' . $estoque['IdProduto'] . '">';
-            echo '<button type="submit">Editar</button></form>';
+            echo '<button type="submit">Movimentação</button></form>';
 
+            echo '<form method="POST" action="apagarBanco.php">';
+            echo '<input type="hidden" name="idProduto_Apagar" value="' . $estoque['IdProduto'] . '">';
+            echo '<button type="submit">Apagar</button></form>';
+            
             echo '<br><br>';
         }
 
+        echo '<h1>Cadastrar um novo Produto</h1>
+            <form method="post" action="CadastrarBanco_Produto.php" id="formCadastro" name="formCadastro" onsubmit="return verificarInformacoes()"> 
+                <div>
+                    <label for="Produto">Nome do Produto:</label>
+                    <input type="text" name="nome" id="nome" required>
+                </div>
+                <div>
+                    <label for="cliente">Descrição:</label>
+                    <input type="text" name="descricao" id="descricao"required>
+                </div>
+                <div>
+                    <label for="Produto">Valor da Unidade:</label>
+                    <input type="number" min="0" name="valor_unitario" id="valor_unitario"required>
+                </div>
+                <div>
+                    <label for="cliente">Quantidade:</label>
+                    <input type="number" min="0" name="Quantidade" id="Quantidade"required>
+                </div>
+                <div>
+                    <label for="Produto">Quantidade Mínima:</label>
+                    <input type="number" min="0" name="Quantidade_Minima" id="Quantidade_Minima"required>
+                </div>
+            <button type="submit">Cadastrar</button>
+        </form>';
                
         $conexao->close();
         ?>
